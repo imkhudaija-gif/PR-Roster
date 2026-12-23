@@ -1,0 +1,1231 @@
+branch,year,section,class,weekday,start,end,status,course_text,room,source_file,page,confidence,reviewed,source_sheet,source_date,source_page
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,08:00,09:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,True,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A1 Sem 3.jpg,1,0.0,True,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,DM DT-301 (PB),DT-301,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,DAA (DT-301) (MBC),DT-301,A1 Sem 3.jpg,1,0.0,True,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,CN DT-803 (PP),DT-803,A1 Sem 3.jpg,1,0.0,True,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,14:00,15:00,CLASS,TOC DT-803 (ST),DT-803,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,08:00,09:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,TOC DT-301 (ST),DT-301,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,DAA (DT-301) (MBC),DT-301,A1 Sem 3.jpg,1,0.0,True,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,OE (DT-109) (JW),DT-109,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,SL-I LAB (B1/B2) (KR/AG) (DT-205),DT-205,A1 Sem 3.jpg,1,0.0,True,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,08:00,09:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,CN (DT-301)(PP),DT-301,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,DAA (DT-301) (MBC),DT-301,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,TOCDT-301 (ST),,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,DM DT-301 (PB),DT-301,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,16:00,17:00,CLASS,SELF DEFENSE,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,08:00,09:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,09:00,10:00,CLASS,CN TRAINING (DT-509),DT-509,A1 Sem 3.jpg,1,0.0,True,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,10:00,11:00,RECESS,RECESS,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,DAA TRAINING (DT-109) (AR),DT-109,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,12:00,13:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,13:00,14:00,RECESS,RECESS,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,14:00,15:00,CLASS,SL-I LAB (B3/B4) (ND/YD) (DT-105),DT-105,A1 Sem 3.jpg,1,0.0,True,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,15:00,16:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,"MINOR (4-5); HONOR(4-6,DT-103)",DT-103,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,08:00,09:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,09:00,10:00,CLASS,DAA TRAINING (DT-509),DT-509,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,10:00,11:00,CLASS,DMDT-203(PB),,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,11:00,12:00,RECESS,RECESS,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,12:00,13:00,CLASS,CN (DT-203)(PP),DT-203,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,13:00,14:00,CLASS,CN TRAINING (DT-409) (PP),DT-409,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,14:00,15:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,15:00,16:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,08:00,09:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSEHONORS(DT-310)/; MINOR(DT-803),DT-310,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,12:00,13:00,RECESS,RECESS,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A1,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A1 Sem 3.jpg,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,CN TRAINING (DT-109) (SHT),DT-109,A10 Sem 3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Monday,11:00,12:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,DM DT-212,DT-212,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Monday,14:00,15:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Monday,15:00,16:00,CLASS,DAA TRAINING (DT-109),DT-109,A10 Sem 3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,DM DT-203,DT-203,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,TOC DT-203,DT-203,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,SL-ILAB (B1/B2) (PM/GN),,A10 Sem 3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Tuesday,14:00,15:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,TOC DT-106,DT-106,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,DAA,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,CN (DT-112),DT-112,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,OE (DT-701),DT-701,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Wednesday,15:00,16:00,RECESS,RECESS,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Thursday,10:00,11:00,CLASS,DAA (DT-708),DT-708,A10 Sem 3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,TOC DT-708,DT-708,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Thursday,12:00,13:00,CLASS,CN (DT-708),DT-708,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Thursday,13:00,14:00,RECESS,RECESS,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Thursday,14:00,15:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Thursday,15:00,16:00,CLASS,CN TRAINING (DT-409),DT-409,A10 Sem 3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,SELF DEFENSE/; MINOR (4 to 5),,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Friday,09:00,10:00,CLASS,DAA TRAINING (DT-109)(KA),DT-109,A10 Sem 3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Friday,11:00,12:00,RECESS,RECESS,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Friday,12:00,13:00,CLASS,DM DT-106,DT-106,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Friday,13:00,14:00,CLASS,DAA DT-106,DT-106,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Friday,14:00,15:00,CLASS,CN DT-106,DT-106,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Friday,15:00,16:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSE HONORS (DT-310); MINOR (DT-803),DT-310,A10 Sem 3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Saturday,12:00,13:00,RECESS,RECESS,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Saturday,14:00,15:00,CLASS,SL-I LAB (B3/B4) (YD/JW),,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A10,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A10 Sem 3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,TOCDT-203(BD),,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,DAA(DT-203)(PD),DT-203,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,SL-I LAB (B/B2) (KR/PMD) (DT-SI1),,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Monday,14:00,15:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Tuesday,10:00,11:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,CN TRAINING (DT-609) (TEP),DT-609,A11 Sem 3,1,0.0,True,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,TOC DT-212 (BD),DT-212,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,CN DT-212 (SPT),DT-212,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Tuesday,16:00,17:00,CLASS,SELFDEFENSE,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,DMDT-203(KI),,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Wednesday,11:00,12:00,RECESS,RECESS,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Wednesday,12:00,13:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,DAA TRAINING (DT-509),DT-509,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,TOCDT-803 (BD),,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Wednesday,16:00,17:00,RECESS,RECESS (3-3:30); SL-I LAB (B3/B4) (KR/AG) (DT-303),DT-303,A11 Sem 3,1,0.0,True,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,OE (DT-301) (GBU),DT-301,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Thursday,12:00,13:00,CLASS,DAA DT-301,DT-301,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Thursday,13:00,14:00,CLASS,DM DT-301 (K),DT-301,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Thursday,14:00,15:00,RECESS,RECESS,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Thursday,15:00,16:00,CLASS,CN DT-103 (SPT),DT-103,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Thursday,16:00,17:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Thursday,17:00,18:00,CLASS,"MINOR(4-5); HONOR(4-6,DT-103)",DT-103,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Friday,10:00,11:00,CLASS,CNDT-304(SPT),,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Friday,11:00,12:00,CLASS,DAA IRAINING (DT-109)(MK),DT-109,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Friday,12:00,13:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Friday,13:00,14:00,RECESS,RECESS,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Friday,14:00,15:00,CLASS,DAADT-203 (PD),,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Friday,15:00,16:00,CLASS,DMDT-203 (KI),,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Saturday,10:00,11:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Saturday,11:00,12:00,CLASS,CN TRAINING (DT-209),DT-209,A11 Sem 3,1,0.0,True,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Saturday,12:00,13:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A11,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A11 Sem 3,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,CNDT-106(KI),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Monday,11:00,12:00,RECESS,RECESS,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Monday,12:00,13:00,CLASS,CN TRAINING (DT-109) (RR),DT-109,A12 Sem 3.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Monday,13:00,14:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Monday,14:00,15:00,CLASS,OE(DT-702)(AA),DT-702,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Tuesday,10:00,11:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,SL-I LAB (B3/B4) (GN/PM)(DT-105)/; SL-I LAB (B1/B2) (SQ/PG) (DT-205),DT-105,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,DAADT-70B(AB),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Tuesday,14:00,15:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Tuesday,15:00,16:00,CLASS,SELFDEFENSE,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Wednesday,10:00,11:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,CN TRAINING (DT-409) (RR),DT-409,A12 Sem 3.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,TOCDT-708(GN),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,DAADT-70B(AB),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,DMDT-310(KI),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Thursday,12:00,13:00,CLASS,DAADT-310(AB),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Thursday,13:00,14:00,CLASS,TOCDT-310 (GN),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Thursday,14:00,15:00,RECESS,RECESS,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Thursday,15:00,16:00,CLASS,CNDT-310 (RR),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,MINOR(4-5); HONOR(4-6DT-103),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Friday,11:00,12:00,CLASS,TOCDT-212(GN),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Friday,12:00,13:00,CLASS,CNDT-212(RR),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Friday,13:00,14:00,RECESS,RECESS,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Friday,14:00,15:00,CLASS,DMDT-304(KI),,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Friday,15:00,16:00,CLASS,DAA TRAINING (DT-109)(CS),DT-109,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSEHONORS(DT-310)/,DT-310,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Saturday,11:00,12:00,CLASS,MINOR(DT-803),DT-803,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Saturday,12:00,13:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A12,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A12 Sem 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,TOCDT-103,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Monday,11:00,12:00,RECESS,RECESS,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Monday,12:00,13:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,CN TRAINING (DT-509) (KM),DT-509,A13 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Monday,14:00,15:00,RECESS,RECESS,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Monday,16:00,17:00,CLASS,DAA TRAINING (DT-509) (AR),DT-509,A13 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,DAA TRAINING (DT-109),DT-109,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Tuesday,11:00,12:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,OE (DT-109),DT-109,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,CN (DT-103),DT-103,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Tuesday,15:00,16:00,CLASS,TOC(DT-103),DT-103,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,CN TRAINING (DT-509),DT-509,A13 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Wednesday,11:00,12:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Wednesday,12:00,13:00,CLASS,DMDT-203(SS),,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Wednesday,13:00,14:00,RECESS,RECESS,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,DAADI-212,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Wednesday,15:00,16:00,CLASS,CNDT-212,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,DAA DT-304,DT-304,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Thursday,12:00,13:00,CLASS,TOC(DT-304),DT-304,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Thursday,13:00,14:00,CLASS,DMDT-304(SS),,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Thursday,14:00,15:00,RECESS,RECESS,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Thursday,15:00,16:00,CLASS,CN DI-212,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,MINOR (4-5); HONOR(4-6.DT-103),DT-103,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Friday,11:00,12:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Friday,12:00,13:00,CLASS,SL-I LAB (B/B2) (GK/YD),,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Friday,13:00,14:00,CLASS,DAA (DT-112),DT-112,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Friday,14:00,15:00,RECESS,RECESS,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Friday,15:00,16:00,CLASS,DM (DT-112),DT-112,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Friday,16:00,17:00,CLASS,SELFDEFENSE,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSEHONORS(DT-310); MINOR(DT-803),DT-310,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Saturday,12:00,13:00,RECESS,RECESS,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Saturday,13:00,14:00,CLASS,SL-I LAB (B3/B4) (GK/SQ),,A13 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A13,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A13 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,08:00,09:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,DAADT-803,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,DMDT-803,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,TOCDT-702,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,14:00,15:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,15:00,16:00,CLASS,SL-I LAB (B1) (GN) (DT-105),DT-105,A14 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,08:00,09:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,CN TRAINING (DT-5O9) (AD),,A14 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,11:00,12:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,DAA DT-301,DT-301,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,DMDT-301(RT),,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,16:00,17:00,CLASS,SELFDEFENSE,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,08:00,09:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,DAA TRAINING DT-1O9 (KA),,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,11:00,12:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,DMDT-203,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,CNDT-203,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,16:00,17:00,CLASS,SL-I LAB (B2) (JW) (DT-I11),,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,08:00,09:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,OE(DT-301),DT-301,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,12:00,13:00,CLASS,TOCDT-203,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,13:00,14:00,CLASS,CNDT-203,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,14:00,15:00,RECESS,RECESS,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,15:00,16:00,CLASS,DAADT-803,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,"MINOR(4-5); HONOR(4-6,DT-1O3)",,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,08:00,09:00,CLASS,CN TRAINING (DT-609) (AD),DT-609,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,10:00,11:00,RECESS,RECESS,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,11:00,12:00,CLASS,CNDT-708,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,12:00,13:00,CLASS,TOCDT-708,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,13:00,14:00,RECESS,RECESS (1-I:30),,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,14:00,15:00,CLASS,SL-ILAB(B3/B4)(SQ/GN),,A14 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,15:00,16:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,08:00,09:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,DAA TRAINING (DT-509),DT-509,A14 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,12:00,13:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A14,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A14 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Monday,09:00,10:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,DAADT-212,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,TOCDT-212(CD),,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Monday,12:00,13:00,CLASS,OE (DT-301),DT-301,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Monday,13:00,14:00,RECESS,RECESS,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Monday,14:00,15:00,CLASS,TOCDT-812,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Monday,15:00,16:00,CLASS,CNDT-812,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,CN (DT-803),DT-803,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,TOC DT-803,DT-803,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,DAADT-B03(AB),,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,TOC(DT-803),DT-803,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,CN DT-803,DT-803,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Tuesday,15:00,16:00,CLASS,DAA(DT-803),DT-803,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Wednesday,09:00,10:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Wednesday,10:00,11:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,SL Lab (B1/B2) (AG/KR) (DT-211)/; SL-I LAB (B3/B4) (YD/SQ) (DT-307),DT-211,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Wednesday,13:00,14:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,DAA TRAINING DT-209(AB),DT-209,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Wednesday,15:00,16:00,RECESS,RECESS (3 TO3:30); DAA TRAINING DT-209 (3:30,DT-209,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Thursday,11:00,12:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Thursday,12:00,13:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Thursday,13:00,14:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Thursday,14:00,15:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Thursday,15:00,16:00,CLASS,CN TRAINING (DT-609) (TEP),DT-609,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,"MINOR (4-5); HONOR (4-6, DT-103)",DT-103,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Friday,11:00,12:00,CLASS,DAA(DT-803),DT-803,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Friday,12:00,13:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Friday,13:00,14:00,RECESS,RECESS,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Friday,14:00,15:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Friday,15:00,16:00,CLASS,CN TRAINING (DT-509),DT-509,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Friday,16:00,17:00,CLASS,SELF DEFENSE,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Saturday,10:00,11:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Saturday,11:00,12:00,CLASS,CSEHONORS(DT-310)/; MINOR(DT-803),DT-310,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Saturday,12:00,13:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A15,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A15 SAP SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,TOC(DT-702),DT-702,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,DAA(DT-702),DT-702,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Monday,12:00,13:00,CLASS,DM(DT-702),DT-702,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Monday,13:00,14:00,RECESS,RECESS,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Monday,14:00,15:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Monday,15:00,16:00,CLASS,SL-ILAB (B1/B2) (W/YD) (DT-205)/SL-I; LAB (B3/B4) (KK) (DT-80S),DT-205,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,DM (DT-304),DT-304,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,DAA (DT-702),DT-702,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Tuesday,12:00,13:00,CLASS,CN(DT-702),DT-702,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Tuesday,13:00,14:00,RECESS,RECESS,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Tuesday,14:00,15:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Tuesday,15:00,16:00,RECESS,CN TRAINING (DT-209) (DN); RECESS (3:45 TO 4 PM),DT-209,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Tuesday,17:00,18:00,CLASS,CN TRAINING (DT-209) (DN),DT-209,A2-Sem-3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,CN (DT-702),DT-702,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,DAA (DT-702),DT-702,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Wednesday,13:00,14:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,OE(DT-701),DT-701,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Wednesday,16:00,17:00,RECESS,RECESS (3:00 to 3:15); DAA TRAINING (DT-409) (B) (3:15 TO,DT-409,A2-Sem-3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,DAA TRAINING (DT-409) (PD),DT-409,A2-Sem-3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Thursday,12:00,13:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Thursday,13:00,14:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Thursday,14:00,15:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Thursday,15:00,16:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Thursday,16:00,17:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Thursday,17:00,18:00,CLASS,HONOR (4-6.DT-103),DT-103,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Friday,11:00,12:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Friday,12:00,13:00,CLASS,DAA (DT-702),DT-702,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Friday,13:00,14:00,CLASS,DMDT-702(RG),,A2-Sem-3.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Friday,14:00,15:00,RECESS,RECESS,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Friday,15:00,16:00,CLASS,CNDT-702 (DN),,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSEHONORS (IT-110),,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Saturday,12:00,13:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A2,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A2-Sem-3.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,TOC DT-701,DT-701,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,DAA (DT-701),DT-701,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,DAA TRAINING (DT-409),DT-409,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Monday,14:00,15:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,TOC (DT-812),DT-812,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,DAA (DT-701),DT-701,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,DMDT-310(SS),,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,SL-I LAB (B1/B2) (VRD/SQ) (DT-306),DT-306,A3,1,0.0,True,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,TOC,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,DAA (DT-701),DT-701,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,DMDT-304(SS),,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,CN DT-304 (SB),DT-304,A3,1,0.0,True,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,OE (DT-301),DT-301,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Thursday,12:00,13:00,RECESS,RECESS,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Thursday,13:00,14:00,CLASS,CN DT- 206 (SB),,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Thursday,14:00,15:00,CLASS,DAA TRAINING (DT-109) (TH),DT-109,A3,1,0.0,True,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Thursday,15:00,16:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,"MINOR (4-5); HONOR (4-6, DT-103)",DT-103,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Friday,11:00,12:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Friday,12:00,13:00,CLASS,CN (DT-206),DT-206,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Friday,13:00,14:00,CLASS,DM DT-206(SS),DT-206,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Friday,14:00,15:00,RECESS,RECESS,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Friday,15:00,16:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Friday,16:00,17:00,CLASS,SL-I LAB (B3/B4) (VRD/PG) (DT-307),DT-307,A3,1,0.0,True,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Saturday,10:00,11:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Saturday,11:00,12:00,CLASS,CSEHONORS(DT-310); MINOR(DT-803),DT-310,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Saturday,12:00,13:00,RECESS,RECESS,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Saturday,13:00,14:00,CLASS,CN TRAINING (DT-509),DT-509,A3,1,0.0,True,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Saturday,16:00,17:00,RECESS,RECESS (3:00 to 3:30); CN TRAINING (DT-509) (B) (3:30 TO 5:30,DT-509,A3,1,0.0,True,Periods,,1
+CSE,2nd year,A3,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A3,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,08:00,09:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,DMDT-310(CK),,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,DAA (DT-301)(MBC),DT-301,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,TOC DT-203 (SR),DT-203,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,14:00,15:00,CLASS,CN(DT-203) (SD),DT-203,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,08:00,09:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,CNDT-310(SD),,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,DAA(DT-301)(MBC),DT-301,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,OE (DT-701) (JW),DT-701,A4,1,0.0,True,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,DAA TRAINING (DT-109),DT-109,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,08:00,09:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,TOCDT-310(SR),,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,DAA(DT-301)(MBC),DT-301,A4,1,0.0,True,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,CNDT-310(SD),,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,DMDT-310(CK),,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,16:00,17:00,CLASS,SELFDEFENSE,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,08:00,09:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,10:00,11:00,CLASS,TOC (DT-803) (SR),DT-803,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,CN TRAINING (DT-609) (SD),DT-609,A4,1,0.0,True,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,12:00,13:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,13:00,14:00,RECESS,RECESS,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,14:00,15:00,CLASS,DAA TRAINING (DT-209) (RG),DT-209,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,15:00,16:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,"MINOR (4-5); HONOR(4-6,DT-103)",DT-103,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,08:00,09:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,11:00,12:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,12:00,13:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,13:00,14:00,CLASS,SL-I LAB (B1/B2) (SR/KR) (DT-306),DT-306,A4,1,0.0,True,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,14:00,15:00,CLASS,DM (DT- 301) (CK),,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,15:00,16:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,16:00,17:00,CLASS,SL-I LAB (B3/B4) (SR/JW) (DT-205),DT-205,A4,1,0.0,True,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,08:00,09:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,09:00,10:00,CLASS,CN TRAINING (DT-509),DT-509,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSEHONORS(DT-310); MINOR(DT-803),DT-310,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,12:00,13:00,RECESS,RECESS,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A4,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A4,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,08:00,09:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,CN DT-708(PP),DT-708,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,DAA (DT-702) (DA),DT-702,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,TOC DT-304 (GK),DT-304,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,14:00,15:00,CLASS,DM DT-304 (SS),DT-304,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,16:00,17:00,CLASS,SELF DEFENSE,,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,08:00,09:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,DM DT-702 (SS),DT-702,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,DAA (DT-702) (DA),DT-702,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,SL-I LAB (B1/B2) (GK/YD) (DT-303),DT-303,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,14:00,15:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,08:00,09:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,DM DT-206(SS),DT-206,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,DAA (DT-702) (DA),DT-702,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,SL-I LAB (B3/B4) (GK/YD) (DT-211),DT-211,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,14:00,15:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,08:00,09:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,09:00,10:00,CLASS,DAA TRAINING (DT-109)(CS),DT-109,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,CN DT-702 (PP),DT-702,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,12:00,13:00,RECESS,RECESS,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,13:00,14:00,CLASS,TOC DT-812 (GK),DT-812,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,14:00,15:00,CLASS,CN TRAINING (DT-509) (PP),DT-509,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,15:00,16:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,16:00,17:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Thursday,17:00,18:00,CLASS,"MINOR (4-5); HONOR (4-6, DT-103)",DT-103,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,08:00,09:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,11:00,12:00,CLASS,OE (DT-702) (SQ),DT-702,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,12:00,13:00,CLASS,DAA (DT-702),DT-702,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,13:00,14:00,CLASS,TOC DT-812 (GK),DT-812,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,14:00,15:00,RECESS,RECESS,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,15:00,16:00,CLASS,CN DT-708(PP),DT-708,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Friday,17:00,18:00,CLASS,CN TRAINING (DT-409),DT-409,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,08:00,09:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,09:00,10:00,CLASS,DAA TRAINING (DT-109),DT-109,A5 SEM 3 NEW TT.pdf,1,0.0,True,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSE HONORS (DT-310); MINOR (DT-803),DT-310,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,12:00,13:00,RECESS,RECESS,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A5,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A5 SEM 3 NEW TT.pdf,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,DM DT-206 (PL),DT-206,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,DAA(DT-701) (PV),DT-701,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,CN DT-206 (DN),DT-206,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Monday,14:00,15:00,CLASS,TOCDT-206,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Monday,16:00,17:00,CLASS,SELF DEFENSE,,A6 SEM 3.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,CN DT-206 (DN),DT-206,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,DAA(DT-701)(PV),DT-701,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Tuesday,12:00,13:00,CLASS,TOCDT-701,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Tuesday,13:00,14:00,RECESS,RECESS,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,DMDT-112(PL),,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Tuesday,15:00,16:00,CLASS,OE(DT-702)(TEP),DT-702,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Tuesday,17:00,18:00,RECESS,RECESS (4 - 4:15 PM); DAA TRAINING (DT-109) (4:15 to 6:15),DT-109,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,DM DT-701 (PL),DT-701,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,DAA (DT-701) (PV),DT-701,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Wednesday,13:00,14:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,SL-I LAB (B1/B2) (VRD/JW) (DT-111),DT-111,A6 SEM 3.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Thursday,09:00,10:00,CLASS,DAA TRAINING (DT-409) (MK),DT-409,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Thursday,11:00,12:00,RECESS,RECESS,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Thursday,12:00,13:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Thursday,13:00,14:00,CLASS,CN TRAINING (DT-509) (DN),DT-509,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Thursday,14:00,15:00,CLASS,TOCDT-301,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Thursday,15:00,16:00,RECESS,RECESS,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Thursday,16:00,17:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Thursday,17:00,18:00,CLASS,"MINOR(4-5); HONOR (4-6,DT-103)",DT-103,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Friday,11:00,12:00,CLASS,CN DT-304(DN),DT-304,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Friday,12:00,13:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Friday,13:00,14:00,CLASS,CN TRAINING (DT-509),DT-509,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Friday,14:00,15:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Friday,15:00,16:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSE HONORS (DT-310); MINOR (DT-803),DT-310,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Saturday,12:00,13:00,RECESS,RECESS,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Saturday,14:00,15:00,CLASS,SL-ILAB (B3/B4) (VRD/PG) (DT-205),DT-205,A6 SEM 3.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A6,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A6 SEM 3.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,SL-I LAB (B1/B2) (AG/YD); SL-I LAB (B3/B4) (GN/SQ),,A7 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Monday,11:00,12:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,DAA DT-301,DT-301,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Monday,14:00,15:00,CLASS,DMDT-301 (PL),,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Monday,16:00,17:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,TOC DT-103,DT-103,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Tuesday,11:00,12:00,RECESS,RECESS,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Tuesday,12:00,13:00,CLASS,CN DT-103 (SB),DT-103,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,DAA TRAINING (DT-409),DT-409,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Tuesday,14:00,15:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Tuesday,16:00,17:00,RECESS,RECESS(3TO3:30); CN TRAINING (DT-409) (SB),DT-409,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,CNDT-103 (SB),,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,TOC DT-103,DT-103,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,DAADT-701,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Wednesday,14:00,15:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Thursday,11:00,12:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Thursday,12:00,13:00,CLASS,DAA DT-701,DT-701,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Thursday,13:00,14:00,CLASS,DM DT-701 (PL),DT-701,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Thursday,14:00,15:00,RECESS,RECESS,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Thursday,15:00,16:00,CLASS,CN DT-701 (SB),DT-701,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,SELFDEFENSE/; HONOR (DT-103),DT-103,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Friday,09:00,10:00,CLASS,CN TRAINING (DT-409)(TH),DT-409,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Friday,10:00,11:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Friday,11:00,12:00,CLASS,TOCDT-103,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Friday,12:00,13:00,RECESS,RECESS,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Friday,13:00,14:00,CLASS,DMDT-103(PL),,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Friday,14:00,15:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Friday,15:00,16:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSEHONORS(DI-310); MINOR(DT-803),DT-803,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Saturday,12:00,13:00,RECESS,RECESS,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Saturday,14:00,15:00,CLASS,DAA TRAINING (DT-109),DT-109,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A7,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A7 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Monday,10:00,11:00,CLASS,CN TRAINING (DT-509) (SD),DT-509,A8 SEM 3,1,0.0,True,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Monday,11:00,12:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,DAA DT-301,DT-301,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Monday,14:00,15:00,CLASS,DM DT-701,DT-701,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Monday,16:00,17:00,RECESS,RECESS (3 TO 3:30); CN TRAINING (DT-609) (SD),DT-609,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,TOC DT-106,DT-106,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Tuesday,11:00,12:00,CLASS,CN DT-106 (SD),DT-106,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Tuesday,13:00,14:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,SL-I LAB (B3/B4) (SR/PG),,A8 SEM 3,1,0.0,True,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Tuesday,16:00,17:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Wednesday,09:00,10:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,DM DT-112,DT-112,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Wednesday,11:00,12:00,RECESS,RECESS,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Wednesday,12:00,13:00,CLASS,TOC DT-701,DT-701,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Wednesday,13:00,14:00,CLASS,DAA DT-701,DT-701,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Wednesday,14:00,15:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Wednesday,15:00,16:00,CLASS,SL-I LAB (B1/B2) (SR/PG),,A8 SEM 3,1,0.0,True,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Thursday,11:00,12:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Thursday,12:00,13:00,CLASS,DAA DT-701,DT-701,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Thursday,13:00,14:00,RECESS,RECESS,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Thursday,14:00,15:00,CLASS,CN DT-206 (SD),DT-206,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Thursday,15:00,16:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Thursday,16:00,17:00,CLASS,SELF DEFENSE/; MINOR(4to5),,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Thursday,17:00,18:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Friday,09:00,10:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Friday,10:00,11:00,CLASS,DM (DT-708),DT-708,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Friday,11:00,12:00,CLASS,OE (DT-702),DT-702,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Friday,12:00,13:00,CLASS,CN DT-701 (SD),DT-701,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Friday,13:00,14:00,RECESS,RECESS (1 TO,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Friday,14:00,15:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Friday,15:00,16:00,RECESS,3:30 to 4 -RECESS,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Saturday,10:00,11:00,CLASS,CSEHONORS(DT-31O)); MINOR(DT-803),DT-803,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Saturday,11:00,12:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Saturday,12:00,13:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Saturday,13:00,14:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A8,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A8 SEM 3,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Monday,09:00,10:00,CLASS,MDM,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Monday,10:00,11:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Monday,11:00,12:00,CLASS,DAA TRAINING (DT-609),DT-609,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Monday,12:00,13:00,RECESS,RECESS,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Monday,13:00,14:00,CLASS,CN (DT-708)(AD),DT-708,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Monday,14:00,15:00,CLASS,OE (DT-702) (AA),DT-702,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Monday,15:00,16:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Monday,16:00,17:00,CLASS,SELFDEFENSE,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Monday,17:00,18:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Tuesday,09:00,10:00,CLASS,MDM,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Tuesday,10:00,11:00,CLASS,DM DT-112 (AL),DT-112,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Tuesday,11:00,12:00,RECESS,RECESS,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Tuesday,12:00,13:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Tuesday,13:00,14:00,CLASS,CN TRAINING (DT-509) (KM),DT-509,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Tuesday,14:00,15:00,CLASS,TOC (DT-304),DT-304,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Tuesday,15:00,16:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Tuesday,16:00,17:00,RECESS,RECESS(3:00TO3:30); SL-I LAB(B2) (JW) (DT-307) (3:30TO 5:30),DT-307,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Tuesday,17:00,18:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Wednesday,09:00,10:00,CLASS,MDM,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Wednesday,10:00,11:00,CLASS,CN DT-B03 (AD),,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Wednesday,11:00,12:00,CLASS,DAADT-803 (PD),,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Wednesday,12:00,13:00,CLASS,DM DT-803(AL),DT-803,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Wednesday,13:00,14:00,RECESS,RECESS,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Wednesday,14:00,15:00,CLASS,CN TRAINING (DT-109),DT-109,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Wednesday,15:00,16:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Wednesday,16:00,17:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Wednesday,17:00,18:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Thursday,09:00,10:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Thursday,10:00,11:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Thursday,11:00,12:00,CLASS,CN (DT-112) (AD),DT-112,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Thursday,12:00,13:00,CLASS,DMDT-112 (AL),,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Thursday,13:00,14:00,CLASS,TOCDT-112 (GBU),,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Thursday,14:00,15:00,RECESS,RECESS,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Thursday,15:00,16:00,CLASS,DAA DT-112 (PD),DT-112,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Thursday,16:00,17:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Thursday,17:00,18:00,CLASS,"MINOR (4-5); HONOR (4-6, DT-103)",DT-103,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Friday,09:00,10:00,CLASS,TOC (DT-212),DT-212,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Friday,10:00,11:00,CLASS,DAA (DT-212),DT-212,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Friday,11:00,12:00,CLASS,DAA TRAINING (DT-409) (PD),DT-409,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Friday,12:00,13:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Friday,13:00,14:00,RECESS,RECESS,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Friday,14:00,15:00,CLASS,SL-I LAB (B1) (PM) (DT-303),DT-303,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Friday,15:00,16:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Friday,16:00,17:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Friday,17:00,18:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Saturday,09:00,10:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Saturday,10:00,11:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Saturday,11:00,12:00,CLASS,CSEHONORS (DT-310); MINOR (DT-803),DT-310,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Saturday,12:00,13:00,RECESS,RECESS,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Saturday,13:00,14:00,CLASS,SL-I LAB (B3/B4) (KR/PM) (DT-306),DT-306,A9 SEM 3 NEW TT.jpeg,1,0.0,True,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Saturday,14:00,15:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Saturday,15:00,16:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Saturday,16:00,17:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+CSE,2nd year,A9,B.Tech CSE Semester III,Saturday,17:00,18:00,UNKNOWN,,,A9 SEM 3 NEW TT.jpeg,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Monday,09:00,10:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Monday,10:00,11:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Monday,11:00,12:00,CLASS,MDM,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Monday,12:00,13:00,CLASS,DMGT(RT),,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Monday,13:00,14:00,RECESS,BREAK,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Monday,14:00,15:00,CLASS,IDS(PYK),,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Monday,15:00,16:00,CLASS,EVS(PM),,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Monday,16:00,17:00,CLASS,POM(NW) R3,R3,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Tuesday,09:00,10:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Tuesday,10:00,11:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Tuesday,11:00,12:00,CLASS,MDM,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Tuesday,12:00,13:00,CLASS,IDS(PYK) MBA,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Tuesday,13:00,14:00,RECESS,BREAK,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Tuesday,14:00,15:00,CLASS,DMGT(RT),,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Tuesday,15:00,16:00,CLASS,PBL Lab-A1-SDU-L1,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Tuesday,16:00,17:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Wednesday,09:00,10:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Wednesday,10:00,11:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Wednesday,11:00,12:00,CLASS,MDM,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Wednesday,12:00,13:00,CLASS,OE(SD) MBA,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Wednesday,13:00,14:00,CLASS,IDS Lab-A1-PYK-L2; SW Lab-A2-VV-L3; PBL Lab-A3-YP-L1,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Wednesday,14:00,15:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Wednesday,15:00,16:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Wednesday,16:00,17:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Thursday,09:00,10:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Thursday,10:00,11:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Thursday,11:00,12:00,CLASS,IT Lab-A2-A3-NW-EC 204; PBL Lab-A1-SDU-L3,EC204,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Thursday,12:00,13:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Thursday,13:00,14:00,CLASS,IDS Lab-A3-PYK-L2; SW Lab-A1-VV-L3; PBL Lab-A2-RK/VM-L1,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Thursday,14:00,15:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Thursday,15:00,16:00,RECESS,BREAK,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Thursday,16:00,17:00,CLASS,IDS(PYK),,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Friday,09:00,10:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Friday,10:00,11:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Friday,11:00,12:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Friday,12:00,13:00,CLASS,DMGT(RT),,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Friday,13:00,14:00,CLASS,IDS(PYK),,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Friday,14:00,15:00,CLASS,EVS(PM),,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Friday,15:00,16:00,RECESS,BREAK,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Friday,16:00,17:00,CLASS,Mentor -Mentee,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Saturday,09:00,10:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Saturday,10:00,11:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Saturday,11:00,12:00,CLASS,SW Lab-A3-VV-L3; IT Lab-A1-NW-L2; PBL Lab-A2-RK/VM-L1,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Saturday,12:00,13:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Saturday,13:00,14:00,RECESS,BREAK,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Saturday,14:00,15:00,CLASS,POM(NW),,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Saturday,15:00,16:00,CLASS,IDS Lab-A2-PYK-L2; PBL Lab-A3-YP-L1,,BCA_sem_III.pdf,1,0.0,True,Periods,,1
+BCA,2nd year,Section A,BCA III Semester,Saturday,16:00,17:00,UNKNOWN,,,BCA_sem_III.pdf,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Monday,09:00,10:00,RECESS,RECESS,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Monday,10:00,11:00,CLASS,ACDEC408,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Monday,11:00,11:30,CLASS,S&S EC408,EC408,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Monday,11:30,12:30,CLASS,HONORS,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Monday,12:30,13:30,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Monday,13:30,14:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Monday,14:00,15:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Monday,15:00,16:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Monday,16:00,17:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Tuesday,09:00,10:00,RECESS,RECESS,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Tuesday,10:00,11:00,CLASS,DSDEC408,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Tuesday,11:00,11:30,CLASS,CAOEC408,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Tuesday,11:30,12:30,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Tuesday,12:30,13:30,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Tuesday,13:30,14:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Tuesday,14:00,15:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Tuesday,15:00,16:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Tuesday,16:00,17:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Wednesday,09:00,10:00,RECESS,RECESS,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Wednesday,10:00,11:00,CLASS,CAO EC408,EC408,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Wednesday,11:00,11:30,CLASS,S&S EC408,EC408,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Wednesday,11:30,12:30,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Wednesday,12:30,13:30,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Wednesday,13:30,14:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Wednesday,14:00,15:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Wednesday,15:00,16:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Wednesday,16:00,17:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Thursday,09:00,10:00,RECESS,RECESS,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Thursday,10:00,11:00,CLASS,ACDEC408,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Thursday,11:00,11:30,CLASS,DSDEC408,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Thursday,11:30,12:30,CLASS,MINOR,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Thursday,12:30,13:30,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Thursday,13:30,14:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Thursday,14:00,15:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Thursday,15:00,16:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Thursday,16:00,17:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Friday,09:00,10:00,RECESS,RECESS,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Friday,10:00,11:00,CLASS,S&SEC408,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Friday,11:00,11:30,CLASS,HONORS,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Friday,11:30,12:30,CLASS,MINOR,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Friday,12:30,13:30,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Friday,13:30,14:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Friday,14:00,15:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Friday,15:00,16:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Friday,16:00,17:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Saturday,09:00,10:00,RECESS,RECESS; Analog Circuits Design (ACD): Dr. P. K. Parlewar,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Saturday,10:00,11:00,CLASS,ACDEC408,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Saturday,11:00,11:30,CLASS,HONORS,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Saturday,11:30,12:30,CLASS,MINOR,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Saturday,12:30,13:30,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Saturday,13:30,14:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Saturday,14:00,15:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Saturday,15:00,16:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section A,EC Semester III,Saturday,16:00,17:00,UNKNOWN,,,ECE M1(A) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Monday,09:00,10:00,RECESS,RECESS,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Monday,10:00,11:00,CLASS,ACDEC308,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Monday,11:00,11:30,CLASS,S&SEC308,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Monday,11:30,12:30,CLASS,HONORS,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Monday,12:30,13:30,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Monday,13:30,14:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Monday,14:00,15:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Monday,15:00,16:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Monday,16:00,17:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Tuesday,09:00,10:00,RECESS,RECESS,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Tuesday,10:00,11:00,CLASS,DSDEC308,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Tuesday,11:00,11:30,CLASS,CAOEC308,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Tuesday,11:30,12:30,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Tuesday,12:30,13:30,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Tuesday,13:30,14:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Tuesday,14:00,15:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Tuesday,15:00,16:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Tuesday,16:00,17:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Wednesday,09:00,10:00,RECESS,RECESS,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Wednesday,10:00,11:00,CLASS,CAO EC308,EC308,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Wednesday,11:00,11:30,CLASS,S&SEC308,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Wednesday,11:30,12:30,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Wednesday,12:30,13:30,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Wednesday,13:30,14:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Wednesday,14:00,15:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Wednesday,15:00,16:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Wednesday,16:00,17:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Thursday,09:00,10:00,RECESS,RECESS,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Thursday,10:00,11:00,CLASS,ACDEC308,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Thursday,11:00,11:30,CLASS,DSDEC308,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Thursday,11:30,12:30,CLASS,MINOR,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Thursday,12:30,13:30,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Thursday,13:30,14:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Thursday,14:00,15:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Thursday,15:00,16:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Thursday,16:00,17:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Friday,09:00,10:00,RECESS,RECESS,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Friday,10:00,11:00,CLASS,DSDEC308,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Friday,11:00,11:30,CLASS,HONORS,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Friday,11:30,12:30,CLASS,MINOR,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Friday,12:30,13:30,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Friday,13:30,14:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Friday,14:00,15:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Friday,15:00,16:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Friday,16:00,17:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Saturday,09:00,10:00,RECESS,RECESS; Analog Circuits Design (ACD): Dr.P.P.Deshpande,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Saturday,10:00,11:00,CLASS,ACDEC308,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Saturday,11:00,11:30,CLASS,HONORS,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Saturday,11:30,12:30,CLASS,MINOR,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Saturday,12:30,13:30,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Saturday,13:30,14:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Saturday,14:00,15:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Saturday,15:00,16:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECE,2nd year,Section B,EC Semester III,Saturday,16:00,17:00,UNKNOWN,,,ECE M2(B) Sem 3.png,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Monday,09:00,10:00,CLASS,MDM,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Monday,10:00,11:00,CLASS,FESIoT,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Monday,11:00,12:00,CLASS,DSA,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Monday,12:00,13:00,RECESS,RECESS,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Monday,13:00,14:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Monday,14:00,15:00,CLASS,PE (B1) EC 202/(UW); EVS(B2) EC 204(CHEM 1),EC202,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Monday,15:00,16:00,CLASS,ML,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Monday,16:00,17:00,CLASS,OE,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Tuesday,09:00,10:00,CLASS,MDM,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Tuesday,10:00,11:00,CLASS,DSA,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Tuesday,11:00,12:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Tuesday,13:00,14:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Tuesday,14:00,15:00,CLASS,PE (B2) EC 202(UW); EVS(B3) EC 204 (CHEM 1),EC202,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Tuesday,15:00,16:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Tuesday,16:00,17:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Wednesday,09:00,10:00,CLASS,MDM,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Wednesday,10:00,11:00,CLASS,ML,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Wednesday,11:00,12:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Wednesday,13:00,14:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Wednesday,14:00,15:00,CLASS,PE (B3) EC 202/(UW); EVS(B1) EC 204 (CHEM 1),EC202,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Wednesday,15:00,16:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Wednesday,16:00,17:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Thursday,09:00,10:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Thursday,10:00,11:00,CLASS,DSA(B1) MATHS LAB-11 (TZ); /FES1oT(B2)EDC LAB (JBZ); ML(B3) MTECH LAB (PAD),,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Thursday,11:00,12:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Thursday,12:00,13:00,RECESS,RECESS,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Thursday,13:00,14:00,CLASS,MENTOR; MENTEE,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Thursday,14:00,15:00,CLASS,HONOR,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Thursday,15:00,16:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Thursday,16:00,17:00,CLASS,MINOR,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Friday,09:00,10:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Friday,10:00,11:00,CLASS,DSA(B2)MATHS-1I (TZ); /FES1oT(B3) EDC LAB (JBZ); ML(B1)MTECH LAB (PAD),,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Friday,11:00,12:00,CLASS,DSA,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Friday,12:00,13:00,RECESS,RECESS,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Friday,13:00,14:00,CLASS,ML,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Friday,14:00,15:00,CLASS,HONOR,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Friday,15:00,16:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Friday,16:00,17:00,CLASS,MINOR,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Saturday,09:00,10:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Saturday,10:00,11:00,CLASS,DSA(B3) MATHS LAB-11 (KK); FES1oT(B1) EDC LAB (JBZ); ML(B2)MTECII LAB (PAD),,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Saturday,11:00,12:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Saturday,12:00,13:00,RECESS,RECESS,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Saturday,13:00,14:00,CLASS,HONOR,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Saturday,14:00,15:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Saturday,15:00,16:00,UNKNOWN,,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section A,Electronics & Computer Science Semester III,Saturday,16:00,17:00,CLASS,MINOR,,III-A.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Monday,09:00,10:00,CLASS,MDM,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Monday,10:00,11:00,CLASS,EVS,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Monday,11:00,12:00,CLASS,DSA,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Monday,12:00,13:00,RECESS,RECESS,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Monday,13:00,14:00,CLASS,EVS(B2) Chemistry Lab (AVB); PE (B2) L4 (PAD/SS),,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Monday,14:00,15:00,CLASS,OE,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Monday,15:00,16:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Monday,16:00,17:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Tuesday,09:00,10:00,CLASS,MDM,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Tuesday,10:00,11:00,CLASS,FESIoT,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Tuesday,11:00,12:00,CLASS,DSA,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Tuesday,13:00,14:00,CLASS,EVS(B3) Chemistry Lab (SSB); PE (B3) L4 (PAD/SS); EVS(B1) Chemistry Lab (PM),,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Tuesday,14:00,15:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Tuesday,15:00,16:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Tuesday,16:00,17:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Wednesday,09:00,10:00,CLASS,FESIoT,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Wednesday,10:00,11:00,CLASS,ML,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Wednesday,11:00,12:00,CLASS,DSA(BI) SYSTEMDESIGN; LAB/(GAM); FESIoT(B2)L3 (DA),,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Wednesday,12:00,13:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Wednesday,13:00,14:00,RECESS,RECESS,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Wednesday,14:00,15:00,CLASS,HONOR,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Wednesday,15:00,16:00,CLASS,MINOR,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Wednesday,16:00,17:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Thursday,09:00,10:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Thursday,10:00,11:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Thursday,11:00,12:00,CLASS,ML(B3) MTECH LAB (VEK); DSA(B2) SYSTEMDESIGN,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Thursday,12:00,13:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Thursday,13:00,14:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Thursday,14:00,15:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Thursday,15:00,16:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Thursday,16:00,17:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Friday,09:00,10:00,CLASS,ML,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Friday,10:00,11:00,CLASS,FESIoT,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Friday,11:00,12:00,CLASS,LAB/(GAM); FESIoT(B3) L3 (VB); ML(BI) MTECH LAB (VEK),,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Friday,12:00,13:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Friday,13:00,14:00,RECESS,RECESS,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Friday,14:00,15:00,CLASS,HONOR,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Friday,15:00,16:00,CLASS,MINOR,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Friday,16:00,17:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Saturday,09:00,10:00,CLASS,FESIoT,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Saturday,10:00,11:00,CLASS,MENTOR; MENTEE,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Saturday,11:00,12:00,CLASS,DSA(B3) SYSTEM DESIGN; LAB/(SCA); FESIoT(B1) L3 (VB); ML(B2) MTECH LAB (VEK),,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Saturday,12:00,13:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Saturday,13:00,14:00,RECESS,RECESS,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Saturday,14:00,15:00,CLASS,HONOR,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Saturday,15:00,16:00,CLASS,MINOR,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section C,Electronics & Computer Science Semester III,Saturday,16:00,17:00,UNKNOWN,,,III-C.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Monday,09:00,10:00,CLASS,MDM,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Monday,10:00,11:00,CLASS,DSA,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Monday,11:00,12:00,CLASS,FESIoT,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Monday,12:00,13:00,RECESS,RECESS,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Monday,13:00,14:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Monday,14:00,15:00,CLASS,/FESIoT(B2) EDC 1.AB (AL); DSA(B2) MATHS LAB(GAM),,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Monday,15:00,16:00,CLASS,EVS,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Monday,16:00,17:00,CLASS,OE,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Tuesday,09:00,10:00,CLASS,MDM,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Tuesday,10:00,11:00,CLASS,FESIoT,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Tuesday,11:00,12:00,CLASS,DSA,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Tuesday,12:00,13:00,RECESS,RECESS,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Tuesday,13:00,14:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Tuesday,14:00,15:00,CLASS,FESIoT(B3)EDC LAB/( AL),,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Tuesday,15:00,16:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Tuesday,16:00,17:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Wednesday,09:00,10:00,CLASS,MDM,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Wednesday,10:00,11:00,CLASS,FESIoT,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Wednesday,11:00,12:00,CLASS,DSA,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Wednesday,12:00,13:00,RECESS,RECESS,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Wednesday,13:00,14:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Wednesday,14:00,15:00,CLASS,DSA(B3) MATHIS LAB (GAM); FESIoT(B1) EDC ILAB (AL),,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Wednesday,15:00,16:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Wednesday,16:00,17:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Thursday,09:00,10:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Thursday,10:00,11:00,CLASS,PE (B1)EC 202/(RS); EVS(B2) EC 204 (CHEM IV),EC202,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Thursday,11:00,12:00,CLASS,FESIoT,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Thursday,12:00,13:00,RECESS,RECESS,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Thursday,13:00,14:00,CLASS,ML(UW),,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Thursday,14:00,15:00,CLASS,HONOR,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Thursday,15:00,16:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Thursday,16:00,17:00,CLASS,MINOR,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Friday,09:00,10:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Friday,10:00,11:00,CLASS,EVS(B3) EC 204 (CHEM IV),EC204,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Friday,11:00,12:00,CLASS,FESIoT,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Friday,12:00,13:00,RECESS,RECESS,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Friday,13:00,14:00,CLASS,DSA,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Friday,14:00,15:00,CLASS,HONOR,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Friday,15:00,16:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Friday,16:00,17:00,CLASS,MINOR,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Saturday,09:00,10:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Saturday,10:00,11:00,CLASS,PE (B3) EC 202/(RS); EVS(B3) EC 204 (CHEM IV),EC202,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Saturday,11:00,12:00,CLASS,DSA,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Saturday,12:00,13:00,RECESS,RECESS,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Saturday,13:00,14:00,CLASS,MENTOR; MENTEE,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Saturday,14:00,15:00,CLASS,HONOR,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Saturday,15:00,16:00,UNKNOWN,,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section D,Electronics & Computer Science Semester III,Saturday,16:00,17:00,CLASS,MINOR,,III-D.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Monday,09:00,10:00,CLASS,MDM,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Monday,10:00,11:00,CLASS,FESIoT,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Monday,11:00,12:00,RECESS,RECESS; DSA,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Monday,12:00,13:00,CLASS,DSA(B2)L5 (TZ); FESIoT(B3)LI (JBZ),,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Monday,13:00,14:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Monday,14:00,15:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Monday,15:00,16:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Monday,16:00,17:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Tuesday,09:00,10:00,CLASS,MDM,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Tuesday,10:00,11:00,CLASS,DSA,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Tuesday,11:00,12:00,RECESS,RECESS; MENTOR,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Tuesday,12:00,13:00,CLASS,FESIoT,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Tuesday,13:00,14:00,CLASS,DSA(B3)L5(TZ); FESIoT(B1)L1 (RD),,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Tuesday,14:00,15:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Tuesday,15:00,16:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Tuesday,16:00,17:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Wednesday,09:00,10:00,CLASS,MDM; PE(B1)L3(JPK/KN),,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Wednesday,10:00,11:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Wednesday,11:00,12:00,RECESS,RECESS; MENTEE; OE,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Wednesday,12:00,13:00,CLASS,FESIOT,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Wednesday,13:00,14:00,CLASS,HONOR,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Wednesday,14:00,15:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Wednesday,15:00,16:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Wednesday,16:00,17:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Thursday,09:00,10:00,CLASS,EVS(B2)ChemistryLab(SLM),,III-E.pdf,1,0.0,True,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Thursday,10:00,11:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Thursday,11:00,12:00,RECESS,RECESS,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Thursday,12:00,13:00,CLASS,FESIoT,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Thursday,13:00,14:00,CLASS,HONOR,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Thursday,14:00,15:00,CLASS,MINOR,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Thursday,15:00,16:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Thursday,16:00,17:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Friday,09:00,10:00,CLASS,PE(B2)L3(JPK/KN); EVS(B3)ChemistryLab(PM),,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Friday,10:00,11:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Friday,11:00,12:00,RECESS,ML; RECESS,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Friday,12:00,13:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Friday,13:00,14:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Friday,14:00,15:00,CLASS,MINOR,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Friday,15:00,16:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Friday,16:00,17:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Saturday,09:00,10:00,CLASS,PE(B3)L3(JPK/KN); EVS(B1)ChemistryLab(CPP),,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Saturday,10:00,11:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Saturday,11:00,12:00,RECESS,FESIoT; RECESS,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Saturday,12:00,13:00,CLASS,ML,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Saturday,13:00,14:00,CLASS,HONOR,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Saturday,14:00,15:00,CLASS,MINOR,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Saturday,15:00,16:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section E,Electronics & Computer Science Semester III,Saturday,16:00,17:00,UNKNOWN,,,III-E.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Monday,09:00,10:00,CLASS,MDM,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Monday,10:00,11:00,CLASS,FESIoT,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Monday,11:00,12:00,RECESS,RECESS,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Monday,12:00,13:00,CLASS,PE(BI)LI(MAHPAG); EVS(B2)ChemistrLab(Manisha),,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Monday,13:00,14:00,CLASS,OE,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Monday,14:00,15:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Monday,15:00,16:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Monday,16:00,17:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Tuesday,09:00,10:00,CLASS,MDM,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Tuesday,10:00,11:00,CLASS,DSA; EVS,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Tuesday,11:00,12:00,RECESS,RECESS,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Tuesday,12:00,13:00,CLASS,PE(B2)LI(MAH/PAG); EVS(B3)ChemistryLab(Savali),,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Tuesday,13:00,14:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Tuesday,14:00,15:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Tuesday,15:00,16:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Tuesday,16:00,17:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Wednesday,09:00,10:00,CLASS,MDM,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Wednesday,10:00,11:00,CLASS,DSA; FESIoT,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Wednesday,11:00,12:00,RECESS,RECESS,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Wednesday,12:00,13:00,CLASS,PE(B3)LI(MAH/PAG); EVS(BI)ChemistrLab(SLV),,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Wednesday,13:00,14:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Wednesday,14:00,15:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Wednesday,15:00,16:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Wednesday,16:00,17:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Thursday,09:00,10:00,CLASS,ML(B3)MIECHLAB(VRG); DSA(B2) L5 (SCA),,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Thursday,10:00,11:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Thursday,11:00,12:00,RECESS,RECESS,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Thursday,12:00,13:00,CLASS,HONOR,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Thursday,13:00,14:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Thursday,14:00,15:00,CLASS,MINOR,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Thursday,15:00,16:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Thursday,16:00,17:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Friday,09:00,10:00,CLASS,ML(BI)MTECHLAB(VRG); DSA(B3) L5 /(SCA),,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Friday,10:00,11:00,CLASS,DSA,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Friday,11:00,12:00,RECESS,RECESS,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Friday,12:00,13:00,CLASS,HONOR,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Friday,13:00,14:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Friday,14:00,15:00,CLASS,MINOR,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Friday,15:00,16:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Friday,16:00,17:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Saturday,09:00,10:00,CLASS,ML(B2)MTECHLAB(VEK),,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Saturday,10:00,11:00,RECESS,RECESS,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Saturday,11:00,12:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Saturday,12:00,13:00,CLASS,MENTOR; HONOR; MENTEE,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Saturday,13:00,14:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Saturday,14:00,15:00,CLASS,MINOR,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Saturday,15:00,16:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1
+ECS,2nd year,Section B,Electronics & Computer Science Semester III,Saturday,16:00,17:00,UNKNOWN,,,lll-B.pdf,1,0.0,False,Periods,,1

@@ -1,0 +1,4 @@
+branch,year,section,class,weekday,start,end,status,course_text,room,source_file,page,confidence,reviewed
+BTech CSE,1st Year,A1,BTech CSE | 1st Year | A1,Monday,10:00,11:00,CLASS,Data Structures DT-301,DT-301,manual_template.csv,1,1.0,true
+BTech CSE,1st Year,A1,BTech CSE | 1st Year | A1,Monday,11:00,12:00,FREE,Free Period,DT-301,manual_template.csv,1,1.0,true
+BTech CSE,1st Year,A1,BTech CSE | 1st Year | A1,Monday,12:00,13:00,RECESS,Lunch Recess,DT-301,manual_template.csv,1,1.0,true
